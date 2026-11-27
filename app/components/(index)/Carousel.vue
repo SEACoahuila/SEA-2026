@@ -123,6 +123,11 @@ export default {
                 //    to: "https://www.comisionseacoahuila.mx/procesos/2025/"
                 //},
                 {
+                    src: "https://firebasestorage.googleapis.com/v0/b/transparenciaseac.appspot.com/o/I7kmevbBVPO8yR9G0mK9%2FGtaPvRPfu8Kt2ycffOHw%2FBanner%20Concurso%20Estatal%20de%20Ensayo.png?alt=media&token=5b0de694-7292-4671-9d62-12e61e99c861",
+                    to: "https://firebasestorage.googleapis.com/v0/b/transparenciaseac.appspot.com/o/I7kmevbBVPO8yR9G0mK9%2FkyYlvOBrjgH7F3p5TbcE%2FPublicacio%CC%81n%20de%20ganadores.pdf?alt=media&token=246203da-1c41-46ad-927c-ea2218b49acc"
+                },
+
+                {
                     src: "https://firebasestorage.googleapis.com/v0/b/transparenciaseac.appspot.com/o/I7kmevbBVPO8yR9G0mK9%2FGtaPvRPfu8Kt2ycffOHw%2FBanners%20p%C3%A1gina%20web%20(14).png?alt=media&token=5d8e6dd4-ec39-4818-b7ed-3c589cb1e036",
                     to: "https://www.comisionseacoahuila.mx/procesos/2026/"
                 },
