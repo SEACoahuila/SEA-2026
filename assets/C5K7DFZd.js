@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Dn as e,t,un as n}from"#entry";var r={mounted(){this.$router.push(`/transparencia/21-40/`)}};function i(t,r,i,a,o,s){return e(),n(`h1`,null,`Redireccionando...`)}var a=t(r,[[`render`,i]]);export{a as default};

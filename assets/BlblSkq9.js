@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{D as e,M as t,fn as n,g as r,j as i,nr as a,rr as o,x as s}from"#entry";import{Lt as c,Ot as l,kt as u}from"./DH2aToqY.js";var d=t({fluid:{type:Boolean,default:!1},...i(),...l(),...c()},`VContainer`),f=e()({name:`VContainer`,props:d(),setup(e,t){let{slots:i}=t,{rtlClasses:c}=r(),{dimensionStyles:l}=u(e);return s(()=>n(e.tag,{class:a([`v-container`,{"v-container--fluid":e.fluid},c.value,e.class]),style:o([l.value,e.style])},i)),{}}});export{f as t};

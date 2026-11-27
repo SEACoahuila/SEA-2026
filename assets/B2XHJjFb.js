@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{v as e,y as t}from"./DH2aToqY.js";import{D as n,M as r,_ as i}from"#entry";var a=r({disabled:Boolean,modelValue:{type:Boolean,default:null},...e()},`VHover`),o=n()({name:`VHover`,props:a(),emits:{"update:modelValue":e=>!0},setup(e,n){let{slots:r}=n,a=i(e,`modelValue`),{runOpenDelay:o,runCloseDelay:s}=t(e,t=>!e.disabled&&(a.value=t));return()=>r.default?.({isHovering:a.value,props:{onMouseenter:o,onMouseleave:s}})}});export{o as t};
